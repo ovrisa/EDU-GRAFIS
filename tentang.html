@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Edu Grafis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="The Vibes Logo" class="logo-img">
+            </div>
+            <div class="nav-wrapper">
+                <nav>
+                    <a href="index.html" class="nav-link">Beranda</a>
+                    <a href="tutorial.html" class="nav-link">Tutorial</a>
+                    <a href="galeri.html" class="nav-link">Galeri</a>
+                </nav>
+                <button class="sidebar-toggle active" id="sidebarToggle">
+                    <span class="hamburger-icon">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button class="sidebar-close" id="sidebarClose">&times;</button>
+        </div>
+        <div class="sidebar-content">
+            <ul class="sidebar-menu">
+                <li><a href="tentang.html" class="sidebar-link active">Tentang Kami</a></li>
+                <li><a href="#" class="sidebar-link" id="kontakBtn">Kontak</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Kontak Modal -->
+    <div class="modal-overlay" id="kontakModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Kontak</h2>
+            <p class="contact-intro">Hubungi kami melalui sosial media</p>
+            
+            <div class="modal-contact-items">
+                <div class="modal-contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>edugrafis@thev4ibes.com</p>
+                </div>
+                
+                <div class="modal-contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>+62 812-3456-7890</p>
+                </div>
+                
+                <div class="modal-contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <h3>Website</h3>
+                    <p>edugrafis.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container page-with-bg">
+        <section class="section-content about-content">
+            
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/putri.jpeg" alt="Ardillia Putri H">
+                    </div>
+                    <div class="member-info">
+                        <h3>Ardillia Putri H</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@theodoraovrisa</p>
+                    </div>
+                </div>
+                
+                <!-- Member 2 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/rahma.jpeg" alt="Rahma Aulia P">
+                    </div>
+                    <div class="member-info">
+                        <h3>Rahma Aulia P</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@ardilliaputri</p>
+                    </div>
+                </div>
+                
+                <!-- Member 3 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/swaana.jpeg" alt="Swa'ana Salwa I.A">
+                    </div>
+                    <div class="member-info">
+                        <h3>Swa'ana Salwa I.A</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@rahmaaulia</p>
+                    </div>
+                </div>
+                
+                <!-- Member 4 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/theo.jpeg" alt="Theodora Ovrisa E">
+                    </div>
+                    <div class="member-info">
+                        <h3>Theodora Ovrisa E</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@swaanasalwa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- About Description -->
+            <div class="about-description">
+                <p>Kami adalah siswa kelas XI SIJA 2 SMKN 7 Semarang yang memiliki ketertarikan di bidang desain grafis dan teknologi. Melalui website Edu Grafis, kami berupaya menciptakan wadah pembelajaran yang interaktif, informatif, dan menyenangkan.</p>
+                
+                <p>Di sini, kami berbagi ilmu, karya, serta inspirasi seputar dunia desain digital agar siapa pun dapat belajar dan berkembang bersama.</p>
+                
+                <p>Kami berharap Edu Grafis dapat menjadi sumber pengetahuan yang bermanfaat sekaligus menginspirasi banyak orang untuk terus berkarya.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Social Media Footer -->
+    <div class="social-footer">
+        <a href="#" class="social-link">
+            <img src="images/logo_tiktok.png" alt="TikTok" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+        <a href="#" class="social-link">
+            <img src="images/logo_ig.png" alt="Instagram" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+        <a href="#" class="social-link">
+            <img src="images/logo_x.png" alt="X" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Edu Grafis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="The Vibes Logo" class="logo-img">
+            </div>
+            <div class="nav-wrapper">
+                <nav>
+                    <a href="index.html" class="nav-link">Beranda</a>
+                    <a href="tutorial.html" class="nav-link">Tutorial</a>
+                    <a href="galeri.html" class="nav-link">Galeri</a>
+                </nav>
+                <button class="sidebar-toggle active" id="sidebarToggle">
+                    <span class="hamburger-icon">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button class="sidebar-close" id="sidebarClose">&times;</button>
+        </div>
+        <div class="sidebar-content">
+            <ul class="sidebar-menu">
+                <li><a href="tentang.html" class="sidebar-link active">Tentang Kami</a></li>
+                <li><a href="#" class="sidebar-link" id="kontakBtn">Kontak</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Kontak Modal -->
+    <div class="modal-overlay" id="kontakModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Kontak</h2>
+            <p class="contact-intro">Hubungi kami melalui sosial media</p>
+            
+            <div class="modal-contact-items">
+                <div class="modal-contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>edugrafis@thev4ibes.com</p>
+                </div>
+                
+                <div class="modal-contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>+62 812-3456-7890</p>
+                </div>
+                
+                <div class="modal-contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <h3>Website</h3>
+                    <p>edugrafis.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container page-with-bg">
+        <section class="section-content about-content">
+            
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/putri.jpeg" alt="Ardillia Putri H">
+                    </div>
+                    <div class="member-info">
+                        <h3>Ardillia Putri H</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@theodoraovrisa</p>
+                    </div>
+                </div>
+                
+                <!-- Member 2 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/rahma.jpeg" alt="Rahma Aulia P">
+                    </div>
+                    <div class="member-info">
+                        <h3>Rahma Aulia P</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@ardilliaputri</p>
+                    </div>
+                </div>
+                
+                <!-- Member 3 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/swaana.jpeg" alt="Swa'ana Salwa I.A">
+                    </div>
+                    <div class="member-info">
+                        <h3>Swa'ana Salwa I.A</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@rahmaaulia</p>
+                    </div>
+                </div>
+                
+                <!-- Member 4 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="images/theo.jpeg" alt="Theodora Ovrisa E">
+                    </div>
+                    <div class="member-info">
+                        <h3>Theodora Ovrisa E</h3>
+                        <p class="member-class">XI SIJA 2 (36)</p>
+                        <p class="member-handle">@swaanasalwa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- About Description -->
+            <div class="about-description">
+                <p>Kami adalah siswa kelas XI SIJA 2 SMKN 7 Semarang yang memiliki ketertarikan di bidang desain grafis dan teknologi. Melalui website Edu Grafis, kami berupaya menciptakan wadah pembelajaran yang interaktif, informatif, dan menyenangkan.</p>
+                
+                <p>Di sini, kami berbagi ilmu, karya, serta inspirasi seputar dunia desain digital agar siapa pun dapat belajar dan berkembang bersama.</p>
+                
+                <p>Kami berharap Edu Grafis dapat menjadi sumber pengetahuan yang bermanfaat sekaligus menginspirasi banyak orang untuk terus berkarya.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Social Media Footer -->
+    <div class="social-footer">
+        <a href="#" class="social-link">
+            <img src="images/logo_tiktok.png" alt="TikTok" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+        <a href="#" class="social-link">
+            <img src="images/logo_ig.png" alt="Instagram" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+        <a href="#" class="social-link">
+            <img src="images/logo_x.png" alt="X" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
