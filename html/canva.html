@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canva - Edu Grafis</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/canva.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="The Vibes Logo" class="logo-img">
+            </div>
+            <div class="nav-wrapper">
+                <nav>
+                    <a href="index.html" class="nav-link">Beranda</a>
+                    <a href="tutorial.html" class="nav-link">Tutorial</a>
+                    <a href="galeri.html" class="nav-link">Galeri</a>
+                </nav>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <span class="hamburger-icon">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button class="sidebar-close" id="sidebarClose">&times;</button>
+        </div>
+        <div class="sidebar-content">
+            <ul class="sidebar-menu">
+                <li><a href="tentang.html" class="sidebar-link">Tentang Kami</a></li>
+                <li><a href="#" class="sidebar-link" id="kontakBtn">Kontak</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Kontak Modal -->
+    <div class="modal-overlay" id="kontakModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Kontak</h2>
+            <p class="contact-intro">Hubungi kami melalui sosial media</p>
+            
+            <div class="modal-contact-items">
+                <div class="modal-contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>edugrafis@thev4ibes.com</p>
+                </div>
+                
+                <div class="modal-contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>+62 812-3456-7890</p>
+                </div>
+                
+                <div class="modal-contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <h3>Website</h3>
+                    <p>edugrafis.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container page-with-bg">
+        <section class="section-content platform-content">
+            <div class="platform-header">
+                <img src="images/logo_canva.png" alt="Canva" class="platform-logo">
+                <h2>Canva</h2>
+            </div>
+            
+            <div class="platform-description">
+                <p>Canva adalah platform desain grafis online yang mudah digunakan oleh pemula maupun professional. Dengan fitur drag-and-drop dan banyak template siap pakai, pengguna bisa membuat berbagai desain seperti poster, presentasi, logo, dan infografis dengan cepat. Untuk mulai mengedit, cukup pilih jenis proyek dan kategori desain yang sesuai melalui menu template. Pemilihan kategori yang tepat membantu proses editing menjadi lebih efisien dan menghasilkan desain yang maksimal.</p>
+            </div>
+
+            <div class="platform-options">
+                <h3>Pilih Jenis Desain</h3>
+                <div class="options-grid">
+                    <div class="option-item" data-type="poster">
+                        <div class="option-icon">📄</div>
+                        <h4>Poster</h4>
+                        <p>Buat poster yang menarik dan eye-catching</p>
+                        <div class="option-description">Poster adalah media visual yang dirancang untuk menarik perhatian. Di Canva, Anda dapat membuat poster dengan berbagai ukuran, template profesional, dan elemen desain yang dapat disesuaikan sesuai kebutuhan Anda.</div>
+                    </div>
+                    <div class="option-item" data-type="presentasi">
+                        <div class="option-icon">📊</div>
+                        <h4>Presentasi</h4>
+                        <p>Desain presentasi profesional yang memukau</p>
+                        <div class="option-description">Presentasi adalah alat komunikasi visual yang efektif. Dengan Canva, Anda dapat membuat slide presentasi yang menarik dengan berbagai desain, animasi, dan fitur interaktif yang mudah digunakan.</div>
+                    </div>
+                    <div class="option-item" data-type="logo">
+                        <div class="option-icon">🎨</div>
+                        <h4>Logo</h4>
+                        <p>Ciptakan logo unik untuk brand kamu</p>
+                        <div class="option-description">Logo adalah identitas visual brand Anda. Canva menyediakan berbagai template logo profesional yang dapat Anda kustomisasi sesuai dengan karakter dan nilai brand Anda.</div>
+                    </div>
+                    <div class="option-item" data-type="infografis">
+                        <div class="option-icon">📈</div>
+                        <h4>Infografis</h4>
+                        <p>Visualisasi data dengan infografis menarik</p>
+                        <div class="option-description">Infografis adalah cara kreatif untuk menyajikan data dan informasi. Canva menyediakan template infografis yang menarik dengan berbagai gaya dan format untuk memvisualisasikan data Anda.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Social Media Footer -->
+    <div class="social-footer">
+        <a href="#" class="social-link">
+            <img src="images/logo_tiktok.png" alt="TikTok" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+        <a href="#" class="social-link">
+            <img src="images/logo_ig.png" alt="Instagram" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+        <a href="#" class="social-link">
+            <img src="images/logo_x.png" alt="X" class="social-icon-img">
+            <span>@thev4ibes_</span>
+        </a>
+    </div>
+
+    <script src="js/index.js"></script>
+    <script src="js/canva.js"></script>
+</body>
+</html>

@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda - Edu Grafis</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Kontak - Edu Grafis</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/kontak.css">
 </head>
 <body>
     <!-- Header & Navigation -->
@@ -15,7 +16,7 @@
             </div>
             <div class="nav-wrapper">
                 <nav>
-                    <a href="index.html" class="nav-link active">Beranda</a>
+                    <a href="index.html" class="nav-link">Beranda</a>
                     <a href="tutorial.html" class="nav-link">Tutorial</a>
                     <a href="galeri.html" class="nav-link">Galeri</a>
                 </nav>
@@ -36,51 +37,35 @@
         <div class="sidebar-content">
             <ul class="sidebar-menu">
                 <li><a href="tentang.html" class="sidebar-link">Tentang Kami</a></li>
-                <li><a href="kontak.html" class="sidebar-link">Kontak</a></li>
+                <li><a href="kontak.html" class="sidebar-link active">Kontak</a></li>
             </ul>
         </div>
     </aside>
 
-
-    <!-- Kontak Modal -->
-    <div class="modal-overlay" id="kontakModal">
-        <div class="modal-content">
-            <button class="modal-close" id="modalClose">&times;</button>
+    <!-- Main Container -->
+    <main class="main-container kontak-page">
+        <section class="section-content contact-content">
             <h2>Kontak</h2>
             <p class="contact-intro">Hubungi kami melalui sosial media</p>
             
-            <div class="modal-contact-items">
-                <div class="modal-contact-item">
+            <div class="contact-items">
+                <div class="contact-item">
                     <div class="contact-icon">📧</div>
                     <h3>Email</h3>
                     <p>edugrafis@thev4ibes.com</p>
                 </div>
                 
-                <div class="modal-contact-item">
+                <div class="contact-item">
                     <div class="contact-icon">📱</div>
                     <h3>WhatsApp</h3>
                     <p>+62 812-3456-7890</p>
                 </div>
                 
-                <div class="modal-contact-item">
+                <div class="contact-item">
                     <div class="contact-icon">🌐</div>
                     <h3>Website</h3>
                     <p>edugrafis.com</p>
                 </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Main Container -->
-    <main class="main-container beranda-main">
-        <section class="beranda-section">
-            <div class="welcome-box">
-                <h2>Selamat datang di Edu Grafis!</h2>
-                <p>Website ini dibuat sebagai ruang belajar desain grafis yang mudah diikuti dan tetap menyenangkan. Di sini, kamu bisa menemukan berbagai tutorial, inspirasi, serta materi yang membantu kamu mengembangkan kreativitas dan kemampuan desainmu.</p>
-                
-                <p>Kami berharap Edu Grafis bisa jadi tempat yang nyaman buat kamu belajar, mencoba hal baru, dan terus berkembang.</p>
-                
-                <p>Selamat menjelajah, semoga setiap hal yang kamu temukan di sini bisa membawa ide-ide baru dan kemampuan yang semakin matang.</p>
             </div>
         </section>
     </main>
@@ -101,6 +86,7 @@
         </a>
     </div>
 
-    <script src="script.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/kontak.js"></script>
 </body>
 </html>
